@@ -53,8 +53,8 @@ Run these commands in _vpncmd_
 
 ```
 NicCreate nonglam
-AccountCreate NongLam /SERVER:[server_ip]:992 /HUB:NongLam /USERNAME:myuser
-AccountPasswordSet NongLam
+AccountCreate NongLam /NICNAME:nonglam /SERVER:[server_ip]:992 /HUB:NongLam /USERNAME:myuser
+AccountPasswordSet NongLam /TYPE:standard
 AccountConnect NongLam
 ```
 Here we use port 992 because the server's port 433 may be occupied.
